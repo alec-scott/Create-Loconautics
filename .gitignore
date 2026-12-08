@@ -30,3 +30,4 @@ deps/
 !CHANGELOG.md
 *.py
 run/
+!PORTING-26.1.md
