@@ -28,8 +28,8 @@
     "fabric-api": ">=${fabric_api_version}",
     "forgeconfigapiport": ">=${forgeconfigapiport_version}",
     "create": "${create_fly_version_range}",
-    "sable": ">=2.0.3",
-    "simulated": ">=1.3.0",
+    "sable": ">=2.0.6",
+    "simulated": ">=1.3.2",
     "java": ">=25"
   },
   "suggests": {

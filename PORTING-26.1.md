@@ -43,8 +43,8 @@ Aeronautics jars, paths in gradle.properties). The upstream NeoForge build files
 - [x] Fork, clone, branch, Loom skeleton, fabric.mod.json
 - [ ] Registrate shim, import map, entrypoints (`@Mod` classes to Fabric initializers)
 - [ ] NeoForge networking, events, capabilities, fluids/items to Fabric equivalents
-- [ ] Sable 2.0.3 vs 2.0.6 API gap (two missing packages so far:
-      `dev.ryanhcode.sable.neoforge.mixinhelper.compatibility.create.harvester`)
+- [x] Sable/Simulated synced to 2.0.6/1.3.2 in the Aeronautics port (branch `26.1-upstream-sync`, local)
+- [ ] Sable's NeoForge-only `neoforge.mixinhelper.compatibility.create.harvester` (2 uses): not in Fabric Sable
 - [ ] Mixin target check against Create Fly / Sable / Simulated
 - [ ] Data conversion (`porting-tools/convert_data_26.pl`)
 - [ ] Optional compat
@@ -57,3 +57,8 @@ Aeronautics jars, paths in gradle.properties). The upstream NeoForge build files
   Create Fly package moves (`com.simibubi.create` -> `com.zurrtum.create`, needs the Rails
   import map), NeoForge APIs, Catnip/Ponder/Flywheel.
   Sable and Simulated mostly resolve already.
+- Synced the Aeronautics port to upstream Sable 2.0.6 / Simulated 1.3.2 (user decision; see that repo's
+  `PORTING-26.1.md`, branch `26.1-upstream-sync`, not pushed). With the new jars, every Sable and Simulated
+  package Loconautics imports resolves except Sable's NeoForge-only Create harvester helper (2 uses).
+  Biggest remaining error groups: NeoForge `Dist`/`OnlyIn` (~240), `EventBusSubscriber` (45), and Create
+  classes that need the Create Fly import map (`IBE`, `SmartBlockEntity`, ...).
