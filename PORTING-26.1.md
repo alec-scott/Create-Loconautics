@@ -11,7 +11,10 @@ Code and data (recipes, tags, loot tables) are MIT. Art is All Rights Reserved:
 `docs/icon.png`, everything under `src/main/resources/assets` and `src/generated/resources/assets`
 (textures, models, blockstates, sounds, fonts, GUI art and lang files). The licence forbids
 copying, redistributing or modifying it without written permission. Don't push asset changes
-or publish a build until the user has decided how to handle this.
+or publish a build without asking.
+
+2026-12-09: the user says they have the author's permission for the art, so asset changes are
+pushed normally. Still ask before any release.
 
 ## Building
 
@@ -29,8 +32,8 @@ Aeronautics jars, paths in gradle.properties). The upstream NeoForge build files
 | Upstream (NeoForge 1.21.1) | Port |
 |---|---|
 | Create 6.0.10-280 | Create Fly 26.1.2-6.0.9-4 (local jar) |
-| Sable 2.0.6 | Sable 2.0.3 from our Aeronautics port (version gap, check API differences) |
-| Create Simulated 1.3.2 | Simulated 1.3.0 from our Aeronautics port (version gap) |
+| Sable 2.0.6 | Sable from our Aeronautics port, to be updated from 2.0.3 to 2.0.6 first (user decision 2026-12-09) |
+| Create Simulated 1.3.2 | Simulated from our Aeronautics port, to be updated from 1.3.0 to 1.3.2 first |
 | Veil 4.3.2 (optional client) | Not available; the Aeronautics port replaced Veil with vanilla rendering |
 | Registrate | Relocated Registrate shim (copy from Steam 'n' Rails / Create Deco `port/registrate`) |
 | CBC, Steam 'n' Rails, CC: Tweaked, JEI, Burnt, Curios | Optional compat; our CBC and Rails ports, Trinkets for Curios |
