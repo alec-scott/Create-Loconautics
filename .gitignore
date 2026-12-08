@@ -29,3 +29,4 @@ deps/
 !README.md
 !CHANGELOG.md
 *.py
+run/
